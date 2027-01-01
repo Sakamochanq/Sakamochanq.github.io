@@ -10,7 +10,6 @@ export default function Home() {
       </p>
       <footer className={styles.footer} aria-label="フッター">
         <img className={styles.popGirl} src="/pop.png" alt="" draggable={false} />
-        <span className={styles.credit}>@Clover</span>
       </footer>
     </section>
   );
