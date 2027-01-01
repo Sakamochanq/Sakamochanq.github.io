@@ -16,7 +16,6 @@ export default function Skill() {
         src="/popSit.png"
         draggable={false}
       />
-      <span className={styles.credit}>@Mauri7super</span>
     </section>
   );
 }

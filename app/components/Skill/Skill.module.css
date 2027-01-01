@@ -54,23 +54,8 @@
     drop-shadow(0 5px 0 rgba(71, 71, 71, .28));
 }
 
-.credit {
-  position: absolute;
-  z-index: 4;
-  bottom: calc(clamp(64px, 9vh, 76px) + 10px);
-  left: clamp(72px, 18vw, 180px);
-  width: clamp(72px, min(22vh, 28vw), 200px);
-  color: rgba(255, 250, 245, .82);
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: .03em;
-  text-align: center;
-  text-shadow: 1px 0 #474747, -1px 0 #474747, 0 1px #474747, 0 -1px #474747;
-}
-
 @media (max-width: 767px) {
-  .popSit,
-  .credit {
+  .popSit {
     bottom: calc(clamp(64px, 9vh, 76px) - 40px);
     left: clamp(20px, 6vw, 44px);
   }
