@@ -75,6 +75,12 @@
   right: var(--character-right);
   bottom: calc(100% - 4px);
   width: auto;
-  height: clamp(120px, min(24vh, 30vw), 245px);
+  height: clamp(120px, min(30vh, 34vw), 270px);
   max-width: calc(100vw - 48px);
+}
+
+@media (max-width: 767px) {
+  .popGirl {
+    height: clamp(135px, min(34vh, 38vw), 290px);
+  }
 }
