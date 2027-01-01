@@ -28,13 +28,17 @@
   display: grid;
   place-items: center;
   background: #fffaf5;
-}
-
-.curtainRising {
-  animation: raiseCurtain 1200ms cubic-bezier(.65, 0, .35, 1) forwards;
+  animation: raiseCurtain 1200ms 2600ms cubic-bezier(.65, 0, .35, 1) forwards;
 }
 
 @keyframes raiseCurtain {
   from { transform: translateY(0); }
   to { transform: translateY(-100%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bootCurtain {
+    animation-delay: 0ms;
+    animation-duration: 1ms;
+  }
 }
