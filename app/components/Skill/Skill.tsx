@@ -12,9 +12,8 @@ export default function Skill() {
       </header>
       <footer className={styles.footer} aria-hidden="true" />
       <img
-        className={styles.pochita}
-        src="/Chainsawman03.png"
-        alt="チェンソーマン"
+        className={styles.popSit}
+        src="/popSit.png"
         draggable={false}
       />
       <span className={styles.credit}>@Mauri7super</span>

@@ -40,10 +40,11 @@
   background: #474747;
 }
 
-.pochita {
+.popSit {
   position: absolute;
   z-index: 3;
-  bottom: calc(clamp(64px, 9vh, 76px) - 3px);
+  opacity: 80%;
+  bottom: calc(clamp(64px, 9vh, 76px) - 75px);
   left: clamp(72px, 18vw, 180px);
   width: auto;
   height: clamp(112px, min(36vh, 40vw), 300px);
@@ -68,8 +69,9 @@
 }
 
 @media (max-width: 767px) {
-  .pochita,
+  .popSit,
   .credit {
+    bottom: calc(clamp(64px, 9vh, 76px) - 40px);
     left: clamp(20px, 6vw, 44px);
   }
 }
