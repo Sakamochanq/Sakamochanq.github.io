@@ -2,26 +2,45 @@
   position: relative;
   display: grid;
   width: 100%;
-  height: 100%;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 360px;
   place-items: center;
   --character-right: clamp(24px, 5vw, 68px);
   background: #ffffff;
   color: #474747;
 }
 
-.introduction {
+.facts {
   position: absolute;
   top: 50%;
   right: 0;
   left: 0;
-  width: min(300px, calc(100% - 48px));
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(92px, 34%) 1fr;
+  width: min(380px, calc(100% - 64px));
   margin: 0 auto;
   color: #474747;
-  font-size: clamp(14px, 1.6vw, 15px);
+  font-size: clamp(12px, 1.4vw, 14px);
   font-weight: 400;
   letter-spacing: .035em;
-  line-height: 1.8;
-  text-align: left;
+  line-height: 1.6;
+}
+
+.fact {
+  display: contents;
+}
+
+.fact dt,
+.fact dd {
+  margin: 0;
+  padding: 7px 8px;
+  border-bottom: 1px solid rgba(71, 71, 71, .16);
+}
+
+.fact dt {
+  font-weight: 700;
 }
 
 @media (min-width: 768px) {
@@ -69,31 +88,22 @@
 
 .popGirl {
   position: absolute;
+  opacity: 80%;
   right: var(--character-right);
-  bottom: calc(100% - 1px);
+  bottom: calc(100% - 4px);
   width: auto;
-  height: clamp(120px, min(24vh, 30vw), 245px);
+  height: clamp(120px, min(30vh, 34vw), 270px);
   max-width: calc(100vw - 48px);
-  filter:
-    drop-shadow(0 2px 0 #474747)
-    drop-shadow(0 -2px 0 #474747)
-    drop-shadow(2px 0 0 #474747)
-    drop-shadow(-2px 0 0 #474747)
-    drop-shadow(7px 8px 0 rgba(71, 71, 71, .3));
 }
 
-.credit {
-  position: absolute;
-  right: var(--character-right);
-  bottom: calc(100% + 6px);
-  width: clamp(79px, min(15.8vh, 19.8vw), 161px);
-  z-index: 1;
-  color: rgba(255, 250, 245, .78);
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: .03em;
-  text-align: center;
-  text-shadow: 1px 0 #474747, -1px 0 #474747, 0 1px #474747, 0 -1px #474747;
-  transform: translateX(clamp(10px, calc(clamp(24px, 5vw, 68px) - 6px), 62px));
-}
+@media (max-width: 767px) {
+  .facts {
+    top: 46%;
+    grid-template-columns: minmax(92px, 34%) 1fr;
+    width: min(260px, calc(100% - 64px));
+  }
 
+  .popGirl {
+    height: clamp(135px, min(34vh, 38vw), 290px);
+  }
+}

@@ -1,20 +1,20 @@
 .stage {
-  display: grid;
   width: 100%;
-  height: 100vh;
-  height: 100dvh;
-  min-height: 360px;
-  overflow: hidden;
-  place-items: center;
+  min-height: max(100vh, 360px);
+  min-height: max(100dvh, 360px);
+  overflow: visible;
   background: #fffaf5;
   position: relative;
 }
 
 .transitionLayer {
-  position: absolute;
+  position: relative;
   z-index: 1;
-  inset: 0;
   display: grid;
+  width: 100%;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 360px;
   place-items: center;
   overflow: hidden;
 }
@@ -28,13 +28,17 @@
   display: grid;
   place-items: center;
   background: #fffaf5;
-}
-
-.curtainRising {
-  animation: raiseCurtain 1200ms cubic-bezier(.65, 0, .35, 1) forwards;
+  animation: raiseCurtain 1200ms 2600ms cubic-bezier(.65, 0, .35, 1) forwards;
 }
 
 @keyframes raiseCurtain {
   from { transform: translateY(0); }
   to { transform: translateY(-100%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bootCurtain {
+    animation-delay: 0ms;
+    animation-duration: 1ms;
+  }
 }
