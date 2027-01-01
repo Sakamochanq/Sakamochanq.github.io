@@ -77,12 +77,6 @@
   width: auto;
   height: clamp(120px, min(24vh, 30vw), 245px);
   max-width: calc(100vw - 48px);
-  filter:
-    /* drop-shadow(0 2px 0 #474747) */
-    /* drop-shadow(0 -2px 0 #474747) */
-    /* drop-shadow(2px 0 0 #474747) */
-    /* drop-shadow(-2px 0 0 #474747) */
-    /* drop-shadow(7px 8px 0 rgba(71, 71, 71, .3)); */
 }
 
 .credit {
