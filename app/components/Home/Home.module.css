@@ -11,19 +11,36 @@
   color: #474747;
 }
 
-.introduction {
+.facts {
   position: absolute;
   top: 50%;
   right: 0;
   left: 0;
-  width: min(300px, calc(100% - 48px));
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(92px, 34%) 1fr;
+  width: min(380px, calc(100% - 64px));
   margin: 0 auto;
   color: #474747;
-  font-size: clamp(14px, 1.6vw, 15px);
+  font-size: clamp(12px, 1.4vw, 14px);
   font-weight: 400;
   letter-spacing: .035em;
-  line-height: 1.8;
-  text-align: left;
+  line-height: 1.6;
+}
+
+.fact {
+  display: contents;
+}
+
+.fact dt,
+.fact dd {
+  margin: 0;
+  padding: 7px 8px;
+  border-bottom: 1px solid rgba(71, 71, 71, .16);
+}
+
+.fact dt {
+  font-weight: 700;
 }
 
 @media (min-width: 768px) {
@@ -80,6 +97,12 @@
 }
 
 @media (max-width: 767px) {
+  .facts {
+    top: 46%;
+    grid-template-columns: minmax(92px, 34%) 1fr;
+    width: min(260px, calc(100% - 64px));
+  }
+
   .popGirl {
     height: clamp(135px, min(34vh, 38vw), 290px);
   }
